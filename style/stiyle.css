@@ -15,6 +15,22 @@
 } .container {
     width: 1200px;
     margin: auto;
+} .heade {
+    position: relative;
+} .head-fix {
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 10;
+    width: 100%;
+    background: transparent;
+    transition: 0.3s ease;
+} .head-fix.active {
+    background: #1E0C00;
+    box-shadow: 0 10px 10px rgba(255, 130, 53, 0.1);
+    .header-list {
+        text-decoration: white;
+    }
 } .header-top-container {
     display: flex;
     align-items: center;
@@ -104,6 +120,7 @@
     align-items: center;
     gap: 220px;
     padding: 0 0 0 30px;
+    margin-top: 140px;
 } .bottom-left-cont {
     position: relative;
     display: flex;
